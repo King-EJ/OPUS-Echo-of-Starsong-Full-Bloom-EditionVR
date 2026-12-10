@@ -1,4 +1,4 @@
-OPUS: ECHO OF STARSONG VR (diorama) - v0.1.3
+OPUS: ECHO OF STARSONG Full Bloom Edition VR (diorama) - v0.1.3
 ============================================
 
 <img width="1200" height="1600" alt="download-opus-echo-of-starsong-offer-umo82" src="https://github.com/user-attachments/assets/e47a0f31-6a75-406b-b5e0-417600b778b5" />
