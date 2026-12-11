@@ -7,6 +7,7 @@ OPUS: ECHO OF STARSONG Full Bloom Edition VR (diorama) - v0.1.3
 Install
 -
 unzip to game folder, only tested with virtual desktop XR
+
   **[Nefarius ViGEmBus](https://github.com/nefarius/ViGEmBus/releases) support - with the driver installed (ViGEmBusSetup_x64.msi in the zip) the VR
         controllers are a real virtual Xbox 360 controller ([Controls] InputMethod = Auto / ViGEm / InputSystem).**
 
@@ -28,7 +29,7 @@ switch diorama / camera view help in navigation map or some dialog scenes
                     
   Menus / title / pause: the game's picture on a floating screen. In play the HUD floats in front of you.
 
-CONTROLS
+VR CONTROLS 
 -
   Left stick = left stick
   
